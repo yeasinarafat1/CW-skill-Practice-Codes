@@ -1,0 +1,259 @@
+@import url("https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Hind Siliguri", sans-serif;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  width: 100%;
+  height: 65px;
+}
+nav .logo {
+  width: 150px;
+  height: 24px;
+}
+nav .nav-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  list-style: none;
+  font-size: 16px;
+  font-weight: 600;
+  font-style: normal;
+}
+nav .nav-item .active{
+    color: #f59120;
+}
+nav .cta{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+nav .cta .number{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    font-weight: 600;
+
+}
+nav .cta .number .img{
+    background-color: #f59120;
+    height: 32px;
+    width: 32px;
+    border-radius: 3.40282e38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btn-primary{
+    background-color: #f59120;
+    outline: none;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.hero{
+    width: 100%;
+    height: 580px;
+    background:
+    radial-gradient(
+      ellipse at 15% 0%,
+      rgba(135, 199, 241, 0.45) 0%,
+      transparent 65%
+    ),
+    linear-gradient(
+      180deg,
+      #91ccef 0%,
+      #b8ddf5 42%,
+      #e5f2fb 78%,
+      #ffffff 100%
+    );
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+.hero .text{
+ width: 600px;   
+    
+}
+.hero .text .glass-text{
+    /* From https://css.glass */
+width: fit-content;
+padding: 0 10px;
+margin-bottom: 10px;
+background: rgba(255, 255, 255, 0.22);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(5px);
+-webkit-backdrop-filter: blur(5px);
+border: 1px solid rgba(255, 255, 255, 0.3);
+}
+.hero .text .heading{
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.hero .text P{
+    font-size: 20px;
+    font-weight: 400;
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+.hero .text button{
+    padding: 20px 30px;
+    font-size: 20px;
+}
+.hero img{
+    width: 480px;
+    height: 550px;
+
+}
+.padding-layer{
+    width: 100%;
+    padding: 20px 20px;
+}
+.courses{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(
+  180deg,
+  #9BCFEA 0%,
+  #B9DDF3 45%,
+  #D9ECF8 80%,
+  #F8FCFF 100%
+);
+width: 100%;
+
+border-radius: 20px;
+}
+.courses .heading{
+    max-width: 770px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.courses .heading h2 {
+    background: linear-gradient(
+        to right,
+        #3080ff 0%,
+        #e12afb 50%,
+        #ff2357 100%
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.courses p{
+    text-align: center;
+    font-size: 20px;
+    font-weight: 400;
+}
+.courses .options{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.courses .options div{
+    padding: 8px 16px;
+    border-radius: 150px;
+    border: 1px solid black;
+    background-color: #D9ECF8;
+}
+.course-flex{
+display: flex;
+align-items: center;
+justify-content: center;
+flex-wrap: wrap;
+gap: 10px;
+width: 100%;
+
+border-radius: 20px;
+
+}
+.course-card{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 296px;
+    
+    background-color: white;
+    border-radius: 20px;
+    position: relative;
+}
+.course-card .discount-badge{
+    position: absolute;
+    top:3px;
+    left: 5px;
+    background-color: white;
+    border: 1px solid #f59120;
+    color: #f59120;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+.course-card .course-thumbnail{
+    width: 100%;
+    height: 192px;
+}
+.course-card .course-thumbnail img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius:20px 20px 0 0 ;
+}
+.course-card .course-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 150px;
+    gap: 8px;
+    padding: 0 20px;
+}
+.course-card .course-content h3{
+    height: 80px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.course-card .course-content  a{
+    width: 100%;
+   text-decoration: none;
+   text-align: center;
+   padding: 5px 15px;
+   font-weight: 600;
+}
+.view-all{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.view-all a{
+    text-decoration: none;
+}
